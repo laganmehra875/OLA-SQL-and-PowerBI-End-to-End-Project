@@ -11,6 +11,7 @@ flowchart LR
     Repo --> PBIX["OLA Project End to End.pbix — Power BI Dashboard"]
     Repo --> DOCX["SQL Question and Query.docx — 8 SQL Views"]
     Repo --> CSV["Bookings-100000-Rows.csv — Sample Query Output"]
+    Repo --> PPT["OLA_Project_Presentation.pptx — 10-Slide Project Deck"]
     Repo --> SHOTS["screenshots/ — 5 Dashboard Page Images"]
     Repo --> META["README.md & .gitignore — Docs & Git Config"]
 
@@ -133,5 +134,6 @@ The queries documented in [`SQL Question and Query.docx`](./SQL%20Question%20and
 
 ## How to Use
 
-1. **Power BI Report**: Open `OLA Project End to End.pbix` in [Microsoft Power BI Desktop](https://powerbi.microsoft.com/desktop/) (Windows or via VM/Parallels on macOS) to explore all 5 dashboard pages and interactive `Date` slicers.
-2. **SQL Queries**: Import your full OLA bookings dataset into MySQL as table `` `bookings-100000-rows` `` and run the `CREATE VIEW` statements from `SQL Question and Query.docx` (or the SQL section above).
+1. **Power BI Report**: Open `OLA Project End to End.pbix` in [Microsoft Power BI Desktop](https://powerbi.microsoft.com/desktop/) (or upload it to [app.powerbi.com](https://app.powerbi.com)) to explore all 5 dashboard pages and interactive `Date` slicers.
+2. **Project Presentation**: Open [`OLA_Project_Presentation.pptx`](./OLA_Project_Presentation.pptx) for a 10-slide executive summary covering KPIs, SQL views, dashboard pages, and recommendations.
+3. **SQL Queries**: Import your full OLA bookings dataset into MySQL as table `` `bookings-100000-rows` `` and run the `CREATE VIEW` statements from `SQL Question and Query.docx` (or the SQL section above).
