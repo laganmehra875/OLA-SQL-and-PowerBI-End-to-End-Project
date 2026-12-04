@@ -4,13 +4,20 @@ End-to-end data analytics project analyzing OLA ride booking data (`bookings-100
 
 ## Project Structure
 
-```text
-.
-├── OLA Project End to End.pbix     # Power BI Desktop interactive dashboard (5 report pages)
-├── SQL Question and Query.docx     # SQL business questions and CREATE VIEW queries
-├── Bookings-100000-Rows.csv        # Sample exported query result (avg ride distance by vehicle type)
-├── .gitignore
-└── README.md
+```mermaid
+flowchart LR
+    Repo["OLA-SQL-and-PowerBI-End-to-End-Project"]
+
+    Repo --> PBIX["OLA Project End to End.pbix — Power BI Dashboard"]
+    Repo --> DOCX["SQL Question and Query.docx — 8 SQL Views"]
+    Repo --> CSV["Bookings-100000-Rows.csv — Sample Query Output"]
+    Repo --> META["README.md & .gitignore — Docs & Git Config"]
+
+    PBIX --> P1["overall — Volume & Status KPIs"]
+    PBIX --> P2["vehicle — 7 Vehicle Categories"]
+    PBIX --> P3["Revenue — Payments & Top 5 Customers"]
+    PBIX --> P4["Cancellation — Customer & Driver Reasons"]
+    PBIX --> P5["Riding — Driver & Rider Ratings"]
 ```
 
 ## Power BI Dashboard Overview
