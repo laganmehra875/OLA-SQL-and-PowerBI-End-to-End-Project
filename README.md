@@ -11,6 +11,7 @@ flowchart LR
     Repo --> PBIX["OLA Project End to End.pbix — Power BI Dashboard"]
     Repo --> DOCX["SQL Question and Query.docx — 8 SQL Views"]
     Repo --> CSV["Bookings-100000-Rows.csv — Sample Query Output"]
+    Repo --> SHOTS["screenshots/ — 5 Dashboard Page Images"]
     Repo --> META["README.md & .gitignore — Docs & Git Config"]
 
     PBIX --> P1["overall — Volume & Status KPIs"]
@@ -29,6 +30,23 @@ The Power BI report ([`OLA Project End to End.pbix`](./OLA%20Project%20End%20to%
 3. **`Revenue`** — **Revenue By Payment Method** (`Payment_Method` vs. `Booking_Value`), ride distance trend by `Date`, and a **Top 5 Customer** table ranked by booking value.
 4. **`Cancellation`** — Summary KPI cards (**Total Booking**, **Success Booking**, **Cancelled Booking**, and **Cancelled Rate** using `Canceled Percentage`) alongside pie charts for **Cancelled Ride By Customer** (`Canceled_Rides_by_Customer`) and **Cancelled Ride By Driver** (`Canceled_Rides_by_Driver`).
 5. **`Riding`** — Side-by-side **Driver Ratings** (`Avg(Driver_Ratings)`) and **Rider Ratings** (`Avg(Customer_Rating)`) cards broken down by all 7 vehicle types.
+
+## Dashboard Screenshots
+
+### 1. Overall
+![Overall Dashboard](./screenshots/01-overall-dashboard.jpg)
+
+### 2. Vehicle Type
+![Vehicle Type Dashboard](./screenshots/02-vehicle-type-dashboard.jpg)
+
+### 3. Revenue
+![Revenue Dashboard](./screenshots/03-revenue-dashboard.jpg)
+
+### 4. Cancellation
+![Cancellation Dashboard](./screenshots/04-cancellation-dashboard.jpg)
+
+### 5. Ratings (`Riding`)
+![Ratings Dashboard](./screenshots/05-ratings-dashboard.jpg)
 
 ## SQL Business Questions & Queries
 
